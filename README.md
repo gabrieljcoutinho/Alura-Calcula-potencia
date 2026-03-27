@@ -1,13 +1,13 @@
-# 📌 Projeto: Função de Potência em JavaScript
+#  Projeto: Função de Potência em JavaScript
 
-## 📖 Descrição
+##  Descrição
 Este projeto implementa uma função que calcula a potência de um número sem usar `Math.pow()` ou o operador `**`.
 
 A lógica é baseada em multiplicação repetida usando um loop `for`.
 
 ---
 
-## ⚙️ Como funciona
+##  Como funciona
 
 A função recebe dois parâmetros:
 
@@ -18,7 +18,7 @@ Ela multiplica o número por ele mesmo `pow` vezes.
 
 ---
 
-## 💻 Código
+##  Código
 
 ```javascript
 function calculaPotencia(num, pow) {
